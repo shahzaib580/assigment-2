@@ -1,0 +1,235 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+
+
+#nav-hero {
+    background: url(../img/hero-bg.jpg);
+    background-size: cover;
+    height: 100vh;
+}
+
+.container {
+    width: 1150px;
+}
+
+.nav-link:hover {
+    color: #fe9a1d;
+}
+
+.nav-link {
+    color: white;
+    font-size: 18px;
+}
+
+.btn {
+    padding: 8px 40px;
+    background-color: #ffbe33;
+    color: #ffffff;
+    border-radius: 45px;
+    margin: 0px 10px;
+    font-size: 18px;
+
+}
+
+.btn:hover {
+    background-color: #db9808;
+    color: white;
+}
+.ctn-btn{
+   padding: 8px 60px;
+    background-color: #ffbe33;
+    color: #ffffff;
+    border-radius: 45px;
+    margin: 0px 10px;
+    font-size: 18px; 
+    border: none;
+    font-size: 18px;
+}
+.ctn-btn:hover{
+     background-color: #db9808;
+    color: white;
+}
+
+/* hero  */
+.herotext {
+    font-size: 60px;
+    margin-top: 250px;
+
+}
+
+.heropara {
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+/* card */
+.card {
+    background-color: #222831;
+    margin-top: 45px;
+    border-radius: 5px;
+    padding: 0px 15px;
+
+}
+
+.image {
+    width: 175px;
+    height: 175px;
+    margin-right: 15px;
+    border-radius: 100%;
+    border: 5px solid #ffbe33;
+    overflow: hidden;
+}
+
+.image img {
+    border-radius: 50%;
+    width: 100%;
+    transition: all .2s ease;
+}
+
+.card:hover img {
+    transform: scale(1.1);
+}
+
+/* menu */
+.menu-link {
+    text-decoration: none;
+    color: black;
+    padding: 7px 25px;
+    border-radius: 25px;
+    transition: all .2s ease;
+
+}
+
+
+.menu-link:hover {
+    color: white;
+    background-color: black;
+}
+
+.menuimg {
+    background-color: #f1f2f3;
+    height: 215px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.menuimg img {
+    width: 30%;
+    align-items: center;
+    justify-content: center;
+    transition: all .5s ease;
+
+
+}
+
+.menucontant {
+    background-color: #222731;
+
+}
+
+.menuheading {
+    font-weight: 600;
+    font-size: 22px;
+
+}
+
+.menupara {
+    font-size: 15px;
+}
+
+.menucardshop {
+    background-color: #ffbe33;
+    border-radius: 50%;
+    padding: 1px 3px;
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.menucard {
+    border-radius: 10px;
+    overflow: hidden;
+
+}
+
+.menucard:hover img {
+    transform: scale(1.2);
+}
+
+/* article*/
+#article {
+    background-color: #222831;
+}
+
+.aritclecontent {
+    margin-top: 200px;
+}
+
+.aritclecontent h3 {
+    font-size: 50px;
+}
+
+.aritclecontent p {
+    font-size: 18px;
+    font-weight: 400;
+}
+
+/* form */
+
+.forminput input {
+    margin-bottom: 20px;
+    width: 550px;
+    border: 1px solid gray;
+    height: 43px;
+    border-radius: 5px;
+    padding-left: 15px;
+    
+}
+
+.forminput select {
+    margin-bottom: 20px;
+    width: 550px;
+    height: 43px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    padding-left: 15px;
+}
+.forminput h2{
+    font-size: 40px;
+    font-weight: 800;
+    margin-bottom: 20px;
+    margin-top: 50px;
+}
+.formmap{
+    margin-top: 120px;
+}
+.formmap iframe{
+    border-radius: 15px;
+}
+
+/* testimonisal */
+.testimonialheading h3{
+    font-size: 40px;
+    font-weight: 800;
+}
+.testimonialcol{
+    background-color:#222831 ;
+    color: white;
+    padding: 20px 20px;
+    border-radius: 10px;
+}
+.testimonialcol p{
+    font-size: 16px;
+}
+.testimonialcol h6{
+    font-size: 18px;
+}
+
+/* footer */
+#footer{
+    background-color: #222831;
+}
+.footercol{
+    color: white;
+}
